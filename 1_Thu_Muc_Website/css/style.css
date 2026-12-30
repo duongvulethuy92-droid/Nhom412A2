@@ -1,0 +1,408 @@
+/* File dinh dang CSS co ban cho website Thanh Am Viet (Tong mau do - vang truyen thong) */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  background-color: #f3efe8;
+  color: #222222;
+  margin: 0;
+  padding: 15px 10px;
+}
+
+.khung {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #d5c7b2;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.09);
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== DAU TRANG CHINH (TRANG CHU - CAN GIUA) ===== */
+.dau-trang-chinh {
+  background-color: #4a1510;
+  background-image: linear-gradient(125deg, #2b120e 0%, #5e1b14 52%, #9a3726 100%);
+  color: #ffffff;
+  padding: 30px 26px;
+  border-bottom: 3px solid #e0a82e;
+  text-align: center;
+}
+
+.noi-dung-dau {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.nhan-di-san {
+  display: inline-block;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 11.5px;
+  font-weight: bold;
+  letter-spacing: 0.8px;
+  color: #f3c85c;
+  background-color: rgba(224, 168, 46, 0.14);
+  border: 1px solid rgba(243, 200, 92, 0.55);
+  border-radius: 20px;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+}
+
+.dau-trang-chinh h1,
+.dau-trang-nho h1 {
+  font-family: "Times New Roman", "Noto Serif", serif;
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.chu-vang {
+  color: #e6a825;
+}
+
+/* ===== DAU TRANG GON CHO CAC TRANG CON (CAN GIUA) ===== */
+.dau-trang-nho {
+  background-color: #4a1510;
+  background-image: linear-gradient(125deg, #2b120e 0%, #5e1b14 55%, #9a3726 100%);
+  color: #ffffff;
+  padding: 24px 26px;
+  border-bottom: 3px solid #e0a82e;
+  text-align: center;
+}
+
+.dau-trang-nho h1 {
+  font-size: 28px;
+  margin: 0 auto 8px auto;
+  max-width: 760px;
+}
+
+.dau-trang-nho p {
+  margin: 0 auto;
+  max-width: 660px;
+  font-size: 14px;
+  color: #f2e6dc;
+}
+
+/* ===== THANH DIEU HUONG ===== */
+nav {
+  background-color: #6b1b14;
+  text-align: center;
+  padding: 9px 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 7px 14px;
+  margin: 2px 3px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #8b261d;
+}
+
+nav a.dang-xem {
+  background-color: #e0a82e;
+  color: #222222;
+}
+
+/* ===== NOI DUNG CHINH ===== */
+main {
+  padding: 22px 26px 28px 26px;
+}
+
+h2 {
+  font-family: "Times New Roman", "Noto Serif", serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #8b261d;
+  border-bottom: 2px solid #e2d4be;
+  padding-bottom: 5px;
+  margin-top: 24px;
+  margin-bottom: 14px;
+}
+
+main > section:first-child h2 {
+  margin-top: 4px;
+}
+
+h3 {
+  font-family: Arial, Tahoma, sans-serif;
+  color: #6b1b14;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #8b261d;
+}
+
+a:hover {
+  color: #6b1b14;
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #d5c7b2;
+  margin: 24px 0;
+}
+
+/* ===== BO CUC ANH BEN TRAI - CHU BEN PHAI ===== */
+.hang-anh-chu {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.cot-anh {
+  width: 310px;
+  flex-shrink: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.anh {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  padding: 4px;
+  background-color: #ffffff;
+  border: 1px solid #d5c7b2;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.chu-thich {
+  font-size: 12.5px;
+  color: #555555;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+.cot-chu {
+  flex: 1;
+}
+
+.cot-chu ul,
+.cot-chu ol {
+  margin-top: 4px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+}
+
+/* ===== 3 THE DAC TRUNG AM NHAC XEP NGANG ===== */
+.hang-mien {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.the-mien {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #faf7f2;
+  border: 1px solid #e2d8c5;
+  border-top: 4px solid #8b261d;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.the-mien h3 {
+  font-size: 16px;
+}
+
+.the-mien p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.nut-xem {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 6px 12px;
+  background-color: #8b261d;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.nut-xem:hover {
+  background-color: #6b1b14;
+  color: #ffffff;
+}
+
+/* ===== GHI CHU NOI BAT ===== */
+aside {
+  background-color: #fdf8ee;
+  border: 1px solid #e0cfa8;
+  border-left: 4px solid #e0a82e;
+  border-radius: 4px;
+  padding: 13px 16px;
+  margin: 20px 0;
+}
+
+aside ul {
+  margin-bottom: 0;
+}
+
+/* ===== BANG TONG HOP ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #8b261d;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #faf6ef;
+}
+
+/* ===== BIEU MAU GOP Y ===== */
+.khung-form {
+  background-color: #faf7f2;
+  border: 1px solid #e2d8c5;
+  border-radius: 4px;
+  padding: 16px 18px;
+}
+
+.khung-form label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #8b261d;
+}
+
+button {
+  font-family: Arial, Tahoma, sans-serif;
+  background-color: #8b261d;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  margin-right: 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6b1b14;
+}
+
+button[type="reset"] {
+  background-color: #666666;
+}
+
+button[type="reset"]:hover {
+  background-color: #4d4d4d;
+}
+
+#thong-bao {
+  color: #1b6e2d;
+  font-weight: bold;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* ===== HIEU UNG NOT NHAC ROI TU TREN XUONG ===== */
+.not-nhac-roi {
+  position: fixed;
+  top: -40px;
+  pointer-events: none;
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  user-select: none;
+  animation-name: roiTuTrenXuong;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes roiTuTrenXuong {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.78;
+  }
+  85% {
+    opacity: 0.68;
+  }
+  100% {
+    transform: translate(var(--gio-ngang), 108vh) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+/* ===== TU DONG XEP DOC TREN MAN HINH NHO ===== */
+@media (max-width: 760px) {
+  .hang-anh-chu,
+  .hang-mien {
+    flex-direction: column;
+  }
+
+  .cot-anh {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .dau-trang-chinh h1 {
+    font-size: 27px;
+  }
+}
